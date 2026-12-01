@@ -4,7 +4,7 @@ source 'https://github.com/CocoaPods/Specs.git'
 target 'YFAdsSDK_Example' do
   
 # 亿帆SDK【必须】
-pod 'YFAdsCSSDK', '6.1.7.0'
+pod 'YFAdsCSSDK', '6.1.7.1'
 #  百度【必须】
 pod 'BaiduMobAdSDK','10.070'
 # 优量汇【必须】
