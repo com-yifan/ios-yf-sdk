@@ -191,6 +191,8 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, assign) NSInteger pkb;
 /// 互动样式
 @property (nonatomic, assign) NSInteger is;
+/// 点停跳转：1 开启（默认），2 关闭；其他值按开启处理。
+@property (nonatomic, assign) NSInteger csj;
 /// 仅摇一次 0： 否 ，1： 是
 @property (nonatomic, assign) NSInteger tc;
 /// 自动点击
@@ -249,7 +251,7 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, assign) NSInteger dss;
 /// 智能摇扭灵敏度规则
 @property (nonatomic, copy, nullable) NSArray<YFAdDynamicSensitivityRule *> *dsr;
-/// ADX 物料数量，1~3；未下发或越界时按 1 请求。
+
 @property (nonatomic, assign) NSInteger mn;
 
 @property (nonatomic, strong, nullable) YFAdSubAdConfig *sac;

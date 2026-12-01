@@ -159,6 +159,8 @@ typedef NS_ENUM(NSInteger, YFBannerViewType) {
 
 /// 滑动点击手势采点，返回YES时表示滑动结束，可以继续触发点击跳转。
 - (BOOL)yf_updateTouchReportViewWithPan:(UIPanGestureRecognizer *)pan;
+@property (nonatomic) BOOL yf_isFusionBanner;
+- (BOOL)yf_shouldSuppressBannerTap;
 @end
 
 
