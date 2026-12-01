@@ -419,6 +419,8 @@ NS_ASSUME_NONNULL_BEGIN
  9：点击(有手指)
  */
 @property (nonatomic, assign) NSInteger is;
+/// 点停跳转：仅为 2 时关闭。
+@property (nonatomic, assign) NSInteger csj;
 
 /// 仅摇一次 0： 否 ，1： 是
 @property (nonatomic, assign) NSInteger tc;

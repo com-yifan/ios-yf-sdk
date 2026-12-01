@@ -191,6 +191,8 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, assign) NSInteger pkb;
 /// 互动样式
 @property (nonatomic, assign) NSInteger is;
+/// 点停跳转：1 开启（默认），2 关闭；其他值按开启处理。
+@property (nonatomic, assign) NSInteger csj;
 /// 仅摇一次 0： 否 ，1： 是
 @property (nonatomic, assign) NSInteger tc;
 /// 自动点击
