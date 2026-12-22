@@ -158,9 +158,12 @@ typedef NS_ENUM(NSUInteger, YFAdnType) {
     YFAdnTypeZD        = 26,
     YFAdnTypeIE        = 27,
     YFAdnTypeIN        = 28,
+    YFAdnTypeDZ        = 30,
     YFAdnTypeYFUW      = 101,
     YFAdnTypeYFZD      = 102,
-    YFAdnTypeYFNAL     = 103
+    YFAdnTypeYFNAL     = 103,
+    YFAdnTypeYFNCA     = 104,
+    YFAdnTypeYFNAZ     = 105
 
 };
 

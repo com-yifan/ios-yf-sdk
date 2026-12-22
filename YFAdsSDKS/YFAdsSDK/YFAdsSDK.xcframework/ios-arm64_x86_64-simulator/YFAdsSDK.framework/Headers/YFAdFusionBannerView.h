@@ -47,6 +47,12 @@ typedef enum : NSUInteger {
     YFAdFusionBannerPlatform_IE,
     // NC
     YFAdFusionBannerPlatform_NC,
+    // Sigmob
+    YFAdFusionBannerPlatform_DZ,
+    // CA
+    YFAdFusionBannerPlatform_CA,
+    // AZ
+    YFAdFusionBannerPlatform_AZ,
 } YFAdFusionBannerPlatform;
 
 /// 融合Banner返回的广告类型
