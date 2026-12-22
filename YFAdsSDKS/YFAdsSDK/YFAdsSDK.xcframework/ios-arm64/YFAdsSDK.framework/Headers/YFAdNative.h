@@ -37,7 +37,10 @@ typedef NS_ENUM(NSInteger, YFAdSourceType) {
     YFAdSourceTypeUW        = 23,
     YFAdSourceTypeKY        = 24,
     YFAdSourceTypeKF        = 25,
-    YFAdSourceTypeZD        = 26
+    YFAdSourceTypeZD        = 26,
+    YFAdSourceTypeDZ        = 30,
+    YFAdSourceTypeCA        = 104,
+    YFAdSourceTypeAZ        = 105
 };
 
 

@@ -1,10 +1,11 @@
 
 platform :ios, '11.0'
 source 'https://github.com/CocoaPods/Specs.git'
+source 'https://github.com/com-yifan/ios-yf-specs.git'
 target 'YFAdsSDK_Example' do
   
 # 亿帆SDK【必须】
-pod 'YFAdsSDK', '6.1.7.1'
+pod 'YFAdsSDK', '6.1.7.2'
 #  百度【必须】
 pod 'BaiduMobAdSDK','10.070'
 # 优量汇【必须】
@@ -13,7 +14,7 @@ pod 'GDTMobSDK' ,'4.16.12'
 pod 'JADYun', '2.6.10'
 pod 'JADYunMotion', '2.6.10'  #京东摇一摇组件
 # 穿山甲【必须】⚠️注意：旧版本有 按照2.3-1方式集成 的，需要去掉 TTSDKFramework
-pod 'Ads-CN', '7.8.1.2', :subspecs => ['BUAdSDK','CSJMediation','BUAdLive-Framework']
+pod 'Ads-CN', '7.9.0.5', :subspecs => ['BUAdSDK','CSJMediation','BUAdLive-Framework']
 # Gromore-Adn适配器
 pod 'GMBaiduAdapter', '10.060.0'
 pod 'GMGdtAdapter', '4.16.10.0'

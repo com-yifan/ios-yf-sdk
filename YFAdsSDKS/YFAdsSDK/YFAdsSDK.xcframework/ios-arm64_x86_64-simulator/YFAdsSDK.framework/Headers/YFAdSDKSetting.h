@@ -34,8 +34,11 @@ extern NSString *const SDK_TAG_KF;
 extern NSString *const SDK_TAG_ZD;
 extern NSString *const SDK_TAG_YFZD;
 extern NSString *const SDK_TAG_YFNAL;
+extern NSString *const SDK_TAG_YFNCA;
+extern NSString *const SDK_TAG_YFNAZ;
 extern NSString *const SDK_TAG_IE;
 extern NSString *const SDK_TAG_NC;
+extern NSString *const SDK_TAG_DZ;
 
 extern NSString *const YFAdSDKTypeAdName;
 extern NSString *const YFAdSDKTypeAdNameSplash;
@@ -62,10 +65,10 @@ extern NSString *const YFAdSDKTypeAdNameRewardVideo;
 @property(nonatomic, assign) BOOL allowAudioSetting;
 
 /// 自定义IDFA，格式需与IDFA格式相同，xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx。
-/// 当前可映射联盟：AY、CSJ、GRO、IE、IN、JC、JD、KF、KS、KY、XU、ZD。
+/// 当前可映射联盟：AY、CSJ、DZ、GRO、IE、IN、JC、JD、KF、KS、KY、XU、ZD。
 @property (nonatomic, copy) NSString * customIDFA;
 /// 是否开启更新定位，默认开启。
-/// 当前可映射联盟：AY、CSJ、GRO、IE、IN、JC、JD、KF、KS、KY、NAL、XU、ZD。
+/// 当前可映射联盟：AY、CSJ、DZ、GRO、IE、IN、JC、JD、KF、KS、KY、NAL、XU、ZD。
 @property (nonatomic, assign) BOOL useLocation;
 /// 是否允许SDK申请定位权限 默认YES
 @property (nonatomic, assign) BOOL requestLocation;
@@ -106,15 +109,15 @@ extern NSString *const YFAdSDKTypeAdNameRewardVideo;
 @property(nonatomic, assign) NSTimeInterval updateLoctionTime;
 
 /// 设置是否允许SDK限制个性化推荐。true限制个性化推荐(关闭个性化推荐)，false不限制(开启个性化推荐)。默认为false开启个性化推荐。
-/// 当前可映射联盟：AY、BD、CSJ、GDT、GRO、IE、IN、JC、KF、KS、KY、NAL、UW、XU、ZD。
+/// 当前可映射联盟：AY、BD、CSJ、DZ、GDT、GRO、IE、IN、JC、KF、KS、KY、NAL、UW、XU、ZD。
 @property (nonatomic, assign) BOOL limitPersonal;
 
 /// 是否允许联盟SDK读取IDFA，默认允许。
-/// 当前可映射联盟：CSJ、GRO、GDT、JD、KF、IN、JC、ZD。
+/// 当前可映射联盟：CSJ、DZ、GRO、GDT、JD、KF、IN、JC、ZD。
 @property (nonatomic, assign) BOOL allowIDFA;
 
 /// 是否允许联盟SDK读取IDFV，默认允许。
-/// 当前可映射联盟：CSJ、GRO、JC。
+/// 当前可映射联盟：CSJ、DZ、GRO、JC。
 @property (nonatomic, assign) BOOL allowIDFV;
 
 /// 是否允许联盟SDK读取IP地址，默认允许。
@@ -122,7 +125,7 @@ extern NSString *const YFAdSDKTypeAdNameRewardVideo;
 @property (nonatomic, assign) BOOL allowIPAddress;
 
 /// 是否允许联盟SDK读取磁盘空间/磁盘权限信息，默认允许。
-/// 当前可映射联盟：CSJ、GRO、ZD。
+/// 当前可映射联盟：CSJ、DZ、GRO、ZD。
 @property (nonatomic, assign) BOOL allowDiskInfo;
 
 /// 是否允许联盟SDK读取WiFi BSSID，默认允许。
@@ -132,7 +135,7 @@ extern NSString *const YFAdSDKTypeAdNameRewardVideo;
 @property (nonatomic, assign) BOOL crashRecord;
 
 /// 是否开启摇一摇/扭一扭等传感器交互广告，默认开启。
-/// 当前可映射联盟：AY、BD、CSJ、GRO、GDT、GE、IN、JC、KF、NAL、XU、ZD。
+/// 当前可映射联盟：AY、BD、CSJ、DZ、GRO、GDT、GE、IN、JC、KF、NAL、XU、ZD。
 @property (nonatomic, assign) BOOL shakeAdEnable;
 
 /// 额外控制参数，一般不需要使用。
